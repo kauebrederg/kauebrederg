@@ -2,6 +2,10 @@
   <img src="./assets/profile-particles.gif" alt="Painel animado com retrato em partículas que se transforma em um anel holográfico e dados do perfil" width="100%" />
 </p>
 
+<p align="center">
+  <img src="./assets/profile-typing.gif" alt="Projetos, código e tecnologia" width="100%" />
+</p>
+
 ## Sobre este perfil
 
 Olá, sou Kaue. Este é meu espaço no GitHub para reunir projetos, explorar ideias e acompanhar minha evolução em tecnologia.
