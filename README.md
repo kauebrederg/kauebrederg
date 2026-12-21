@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-hero.svg" alt="Perfil GitHub de kauebrederg, com capa geométrica roxa" width="100%" />
+  <img src="./assets/hacker-terminal.gif" alt="Capa animada em estilo terminal com chuva de código e holograma roxo" width="100%" />
 </p>
 
 ## Sobre este espaço
