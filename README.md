@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-particles.gif" alt="Painel animado com retrato em partículas que se transforma em um anel holográfico e dados do perfil" width="100%" />
+  <img src="./assets/profile-hybrid.gif" alt="Terminal azul e roxo com retrato em partículas, anel holográfico e símbolo de código" width="100%" />
 </p>
 
 <p align="center">
