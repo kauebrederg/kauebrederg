@@ -1,13 +1,21 @@
 <p align="center">
-  <img src="./banner-matrix-roxo.gif" alt="Chuva animada de caracteres roxos" width="1200" height="360" />
+  <img src="./assets/profile-hero.svg" alt="Perfil GitHub de kauebrederg, com capa geométrica roxa" width="100%" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/kauebrederg?tab=repositories"><img src="./assets/repositories.svg" alt="Explorar repositórios" width="1200" height="100" /></a>
-</p>
+## Sobre este espaço
+
+Olá, sou Kaue. Este é meu espaço no GitHub para reunir projetos, explorar ideias e acompanhar minha evolução em tecnologia.
+
+## Navegue pelo perfil
 
 <p align="center">
-  <a href="https://github.com/kauebrederg?tab=repositories">Repositórios</a> &nbsp; · &nbsp;
-  <a href="https://github.com/kauebrederg?tab=stars">Stars</a> &nbsp; · &nbsp;
-  <a href="https://github.com/kauebrederg#js-contribution-activity-description">Atividade</a>
+  <a href="https://github.com/kauebrederg?tab=repositories"><img src="./assets/nav-repos.svg" alt="Explorar repositórios" width="31%" /></a>
+  <a href="https://github.com/kauebrederg#js-contribution-activity-description"><img src="./assets/nav-activity.svg" alt="Ver atividade e contribuições" width="31%" /></a>
+  <a href="https://github.com/kauebrederg?tab=stars"><img src="./assets/nav-stars.svg" alt="Ver repositórios com estrelas" width="31%" /></a>
+</p>
+
+---
+
+<p align="center">
+  <sub>Perfil pessoal · <a href="https://github.com/kauebrederg">@kauebrederg</a></sub>
 </p>
