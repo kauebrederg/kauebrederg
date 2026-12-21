@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./assets/hacker-terminal.gif" alt="Capa animada em estilo terminal com chuva de código e holograma roxo" width="100%" />
+  <img src="./assets/profile-particles.gif" alt="Painel animado com retrato em partículas que se transforma em um anel holográfico e dados do perfil" width="100%" />
 </p>
 
-## Sobre este espaço
+## Sobre este perfil
 
 Olá, sou Kaue. Este é meu espaço no GitHub para reunir projetos, explorar ideias e acompanhar minha evolução em tecnologia.
 
