@@ -10,6 +10,12 @@
 
 Olá, sou Kaue. Este é meu espaço no GitHub para reunir projetos, explorar ideias e acompanhar minha evolução em tecnologia.
 
+<h2 align="center">Tech Stack</h2>
+
+<p align="center">
+  <img src="./assets/tech-stack.png" alt="Python, JavaScript, TypeScript, React, HTML5, CSS, Git, Docker e VS Code" width="520" />
+</p>
+
 ## Navegue pelo perfil
 
 <p align="center">
